@@ -1,1 +1,1 @@
-export const baseUrl = "https://blocksjs-production.up.railway.app"
+export const baseUrl = "https://https://tranquil-presence-production-8aba.up.railway.app"
